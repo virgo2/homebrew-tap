@@ -1,6 +1,6 @@
 cask "quotamini" do
-  version "1.2.2"
-  sha256 "918745fae4290d11d65cb135c90e0759ef89c083b23e289e680f4687cf8df923"
+  version "1.2.3"
+  sha256 "27c38e08de94a8522b2076bcb9fc8adc3f967e043dd784068df61ba1d864aa7c"
 
   url "https://github.com/virgo2/QuotaMini/releases/download/v#{version}/QuotaMini-#{version}-arm64.zip"
   name "QuotaMini"
